@@ -1,0 +1,15 @@
+{
+  "name": "summary-bar",
+  "owner": {
+    "name": "0xc00010ff"
+  },
+  "plugins": [
+    {
+      "name": "summary-bar",
+      "source": "./"
+    }
+  ],
+  "metadata": {
+    "description": "Shows the goal and current step of each Claude Code chat above the prompt."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "summary-bar",
+  "version": "0.1.0",
+  "description": "Shows the goal and current step of each Claude Code chat above the prompt.",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "0xc00010ff"
+  }
+}
