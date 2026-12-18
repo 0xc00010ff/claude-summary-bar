@@ -13,13 +13,15 @@ A Claude Code plugin that shows the goal and current step of each chat above the
 
 ## Install
 
-From this checkout, run the following command and open a new Claude Code session.
+Run this command and open a new Claude Code session.
 
 ```sh
-claude plugin install summary-bar --marketplace "$PWD"
+claude plugin install summary-bar --marketplace 0xc00010ff/claude-summary-bar
 ```
 
-If you used the bar bundled with Clarity 0.1.0, update Clarity to the skills-only release before enabling this plugin. Both versions register `/summary`. The standalone plugin starts its own saved summaries. Previously pinned text stays in the old Clarity store.
+For a local install, replace `0xc00010ff/claude-summary-bar` with the path to your checkout.
+
+If you used the bar bundled with [Clarity](https://github.com/0xc00010ff/claude-clarity) 0.1.0, update Clarity to 0.2.0 or later first. The old plugin also registers `/summary`. The standalone plugin starts its own summary history. Previously pinned text stays in the old Clarity store.
 
 ## Test
 
